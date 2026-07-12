@@ -1,0 +1,14 @@
+const accountId = 1234
+let accountEmail = "kumarshwet65@gmail.com"
+var accountPassword = "1234"
+accountCity = "jaipur"
+let accountState;
+
+// we also declare something without variables and constant but it is not considered as a good practice
+// accountId = 33445
+// {} this is scope we do not use var because this is very less useful as someone use loops with scope and uses the keyword same as with var then it changes this was the main problem
+accountEmail = "wen@gmail.com"
+accountCity = "pune"
+accountPassword = "3773"
+ console.log(accountId);
+console.table([accountId, accountEmail, accountCity, accountPassword, accountState])
